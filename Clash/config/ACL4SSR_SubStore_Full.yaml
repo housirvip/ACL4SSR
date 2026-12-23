@@ -67,6 +67,9 @@ proxy-groups:
   - name: Ⓜ️ 微软服务
     type: select
     proxies: [DIRECT, 🚀 节点选择, 🇺🇲 美国节点, 🇭🇰 香港节点, 🇨🇳 台湾节点, 🇸🇬 狮城节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🚀 手动切换]
+  - name: GitHub
+    type: select
+    proxies: [DIRECT, 🚀 节点选择, 🇺🇲 美国节点, 🇭🇰 香港节点, 🇨🇳 台湾节点, 🇸🇬 狮城节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🚀 手动切换]
   - name: 🍎 苹果服务
     type: select
     proxies: [DIRECT, 🚀 节点选择, 🇺🇲 美国节点, 🇭🇰 香港节点, 🇨🇳 台湾节点, 🇸🇬 狮城节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🚀 手动切换]
@@ -165,6 +168,7 @@ rule-providers:
   ACL4SSR-Bilibili: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/Bilibili.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list}
   ACL4SSR-ChinaMedia: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/ChinaMedia.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list}
   ACL4SSR-ProxyMedia: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/ProxyMedia.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list}
+  ACL4SSR-GitHub: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/Github.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list}
   ACL4SSR-ProxyGFWlist: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/ProxyGFWlist.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list}
   ACL4SSR-ChinaDomain: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/ChinaDomain.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list}
   ACL4SSR-ChinaCompanyIp: {type: http, behavior: classical, format: text, interval: 86400, path: ./rules/ACL4SSR_Full/ChinaCompanyIp.list, url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list}
@@ -198,6 +202,7 @@ rules:
   - RULE-SET,ACL4SSR-Bilibili,📺 哔哩哔哩
   - RULE-SET,ACL4SSR-ChinaMedia,🌏 国内媒体
   - RULE-SET,ACL4SSR-ProxyMedia,🌍 国外媒体
+  - RULE-SET,ACL4SSR-GitHub,GitHub
   - RULE-SET,ACL4SSR-ProxyGFWlist,🚀 节点选择
   - RULE-SET,ACL4SSR-ChinaDomain,🎯 全球直连
   - RULE-SET,ACL4SSR-ChinaCompanyIp,🎯 全球直连
